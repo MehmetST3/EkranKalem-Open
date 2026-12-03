@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="450" viewBox="0 0 1280 450" role="img" aria-labelledby="cover-title cover-desc">
+  <title id="cover-title">EkranKalem: Durdur. Çiz. Devam et.</title>
+  <desc id="cover-desc">Koyu renkli bir Windows ekranı ve tablette mavi kalemle işaretlenmiş bir ders grafiği. Bu, kullanım çizimidir.</desc>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#1d2b3e" />
+      <stop offset="1" stop-color="#172334" />
+    </linearGradient>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M25 0H0V25" fill="none" stroke="#344860" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="1278" height="448" rx="24" fill="#141a23" stroke="#40526a" />
+  <path d="M55 386H1225M455 52V386" fill="none" stroke="#344257" />
+  <circle cx="455" cy="386" r="3" fill="#a9d0ff" />
+
+  <g transform="translate(57 49)">
+    <rect width="51" height="51" rx="12" fill="#202b3a" stroke="#40526a" />
+    <path d="M37 23v-6a3 3 0 0 0-3-3H15a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h8m-2 5h9" fill="none" stroke="#eff4fb" stroke-linecap="round" stroke-width="2.6" />
+    <path d="m27 30 9-9a2 2 0 0 1 3 0l2 2a2 2 0 0 1 0 3l-9 9-6 2z" fill="#a9d0ff" />
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="122" y="81" fill="#b3c2d6" font-size="19" font-weight="600" letter-spacing="1.6">EKRANKALEM</text>
+    <text x="55" y="169" fill="#eff4fb" font-size="65" font-weight="700" letter-spacing="-2.4">Durdur.</text>
+    <text x="55" y="240" fill="#a9d0ff" font-size="65" font-weight="700" letter-spacing="-2.4">Çiz.</text>
+    <text x="55" y="311" fill="#eff4fb" font-size="65" font-weight="700" letter-spacing="-2.4">Devam et.</text>
+  </g>
+  <text x="56" y="417" fill="#b3c2d6" font-family="Consolas, monospace" font-size="15" letter-spacing="1.4">WINDOWS + ANDROID</text>
+
+  <!-- The dark source screen and blue traced tablet are an illustration, not mocked UI controls. -->
+  <g>
+    <rect x="518" y="61" width="446" height="255" rx="17" fill="#0e141e" stroke="#40526a" stroke-width="2" />
+    <rect x="531" y="74" width="420" height="226" rx="9" fill="#1f2b3b" />
+    <path d="M551 270H929M589 104V278" stroke="#627b96" stroke-width="2" />
+    <path d="M562 121C613 121 614 245 684 245S756 116 815 116S874 196 921 196" fill="none" stroke="#738dab" stroke-width="3" />
+    <rect x="554" y="92" width="61" height="31" rx="7" fill="#28384c" />
+    <path d="M579 101v13m11-13v13" stroke="#a9d0ff" stroke-width="3" stroke-linecap="round" />
+    <path d="M723 316v26l-24 15h84l-24-15v-26" fill="#222f42" stroke="#40526a" stroke-width="2" stroke-linejoin="round" />
+  </g>
+  <g>
+    <rect x="750" y="135" width="446" height="231" rx="21" fill="#0c1119" stroke="#6c88a8" stroke-width="2" />
+    <rect x="764" y="149" width="418" height="203" rx="11" fill="url(#paper)" />
+    <rect x="764" y="149" width="418" height="203" rx="11" fill="url(#grid)" opacity=".7" />
+    <path d="M788 299h361m-327-122v137" fill="none" stroke="#758da9" stroke-width="1.7" />
+    <path d="M802 187C852 185 853 284 908 284S960 180 1015 180S1073 240 1146 227" fill="none" stroke="#d4e2f3" stroke-width="2.7" />
+    <path d="M861 263C881 281 892 286 908 284S937 270 947 248M845 274l86-68" fill="none" stroke="#a9d0ff" stroke-width="3.8" stroke-linecap="round" />
+    <circle cx="908" cy="284" r="6" fill="#a9d0ff" />
+    <path d="M970 280c21-1 37-6 51-18m-51 18 8-9m-8 9 11 3" fill="none" stroke="#a9d0ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="m1037 253 109 57a8 8 0 0 1-7 14l-110-57-12-14z" fill="#a9d0ff" stroke="#141a23" stroke-width="2" stroke-linejoin="round" />
+    <path d="m1033 254-5 12m102 37-6 13" stroke="#304862" stroke-width="2" />
+  </g>
+  <text x="1224" y="417" text-anchor="end" fill="#b3c2d6" font-family="Consolas, monospace" font-size="14" letter-spacing="1.2">YEREL AĞ · KULLANIM ÇİZİMİ</text>
+</svg>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EkranKalem</string>
+    <string name="connect">Bağlan</string>
+    <string name="disconnect">Bağlantıyı kes</string>
+    <string name="enable_pen">S Pen’i aç</string>
+    <string name="disable_pen">S Pen’i kapat</string>
+    <string name="pen_pad">Kalem yüzeyi</string>
+    <string name="pen_pad_guide">S Pen’i yüzeyde kullan, çizgiyi PC’de takip et.</string>
+    <string name="pen_pad_area">S Pen çizim alanı</string>
+    <string name="pen_permission">Windows’ta S Pen’e izin verip yayını yeniden aç.</string>
+    <string name="pen_stopped">S Pen bağlantısı kapandı. Windows’u kontrol edip tekrar dene.</string>
+    <string name="connecting_pen">S Pen için Windows’a bağlanılıyor.</string>
+    <string name="connecting_video">PC’ye bağlanılıyor. İlk görüntü bekleniyor.</string>
+    <string name="invalid_pairing">Bu kod geçerli değil. Windows’taki kodu başından sonuna kopyala.</string>
+</resources>

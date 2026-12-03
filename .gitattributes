@@ -1,0 +1,2 @@
+# Preserve the upstream NSIS license byte-for-byte, including its trailing spaces.
+licenses/COPYING -text whitespace=-blank-at-eol

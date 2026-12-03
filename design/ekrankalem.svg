@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64" role="img" aria-label="EkranKalem">
+  <rect width="62" height="62" x="1" y="1" rx="14" fill="#141A23"/>
+  <rect width="61" height="61" x="1.5" y="1.5" rx="13.5" fill="none" stroke="#40526A"/>
+  <path d="M47 28V20a4 4 0 0 0-4-4H17a4 4 0 0 0-4 4v20a4 4 0 0 0 4 4h10m-4 6h13" fill="none" stroke="#EFF4FB" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="m35 39 13-13a3 3 0 0 1 4 0l2 2a3 3 0 0 1 0 4L41 45l-8 2z" fill="#A9D0FF"/>
+  <path d="m46 28 6 6M35 39l6 6" fill="none" stroke="#141A23" stroke-width="1.7"/>
+</svg>

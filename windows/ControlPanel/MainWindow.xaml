@@ -1,0 +1,100 @@
+<Window x:Class="EkranKalem.ControlPanel.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="EkranKalem" xml:lang="tr-TR" Width="580" MinWidth="440" Height="780" MinHeight="480"
+        WindowStartupLocation="CenterScreen" Background="#141A23" Foreground="#EFF4FB"
+        Icon="Assets/EkranKalem.ico" FontFamily="Segoe UI Variable Text, Segoe UI" FontSize="15"
+        UseLayoutRounding="True" Closing="CloseWindow">
+    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+        <StackPanel x:Name="Body" Margin="32,28">
+            <StackPanel.RenderTransform><TranslateTransform /></StackPanel.RenderTransform>
+            <StackPanel Orientation="Horizontal">
+                <Image Source="Assets/EkranKalem.ico" Width="44" Height="44" Margin="0,0,12,0" />
+                <StackPanel>
+                    <TextBlock Text="EkranKalem" FontSize="28" FontWeight="SemiBold" />
+                    <TextBlock Text="Windows ve tablet çalışma alanı" Foreground="#B3C2D6" FontSize="14" />
+                </StackPanel>
+            </StackPanel>
+
+            <Separator Margin="0,20,0,16" />
+            <TextBlock Text="Tablete yayın" FontSize="19" FontWeight="SemiBold" />
+            <Label Content="Yerel ağ bağdaştırıcısı" Target="{Binding ElementName=Adapters}"
+                   Padding="0" Margin="0,12,0,4" FontSize="14" />
+            <ComboBox x:Name="Adapters" DisplayMemberPath="Label" MinHeight="36" />
+            <Label Content="Yayın modu" Target="{Binding ElementName=DisplayMode}" Padding="0"
+                   Margin="0,12,0,4" FontSize="14" />
+            <ComboBox x:Name="DisplayMode" AutomationProperties.AutomationId="DisplayMode" MinHeight="36">
+                <ComboBoxItem Content="Yansıt · mevcut ekran" AutomationProperties.AutomationId="ModeMirror" />
+                <ComboBoxItem Content="Yeni ekran · Windows’u genişlet" AutomationProperties.AutomationId="ModeExtended" />
+            </ComboBox>
+            <Label Content="Windows ekranı" Target="{Binding ElementName=MonitorChoice}" Padding="0"
+                   Margin="0,12,0,4" FontSize="14" />
+            <DockPanel LastChildFill="True">
+                <Button x:Name="RefreshMonitors" DockPanel.Dock="Right" Margin="8,0,0,0" Content="Yenile"
+                        Click="RefreshMonitorsClick" MinHeight="36" ToolTip="Windows ekranları listesini yenile" />
+                <ComboBox x:Name="MonitorChoice" AutomationProperties.AutomationId="MonitorChoice"
+                          DisplayMemberPath="Label" MinHeight="36" />
+            </DockPanel>
+            <Button x:Name="ToggleVirtual" Content="Sanal ekranı aç" HorizontalAlignment="Left"
+                    AutomationProperties.AutomationId="ToggleVirtual" Visibility="Collapsed"
+                    Click="ToggleVirtualClick" MinHeight="36" Margin="0,8,0,0" />
+            <Label Content="Yayın kare hızı" Target="{Binding ElementName=FrameRate}" Padding="0"
+                   Margin="0,12,0,4" FontSize="14" />
+            <ComboBox x:Name="FrameRate" SelectedIndex="0" MinHeight="36"
+                      AutomationProperties.AutomationId="FrameRate">
+                <ComboBoxItem Content="60 fps" />
+                <ComboBoxItem x:Name="Rate120" Content="120 fps · hedef" AutomationProperties.AutomationId="Rate120" />
+            </ComboBox>
+            <TextBlock x:Name="RateHint" Foreground="#B3C2D6" TextWrapping="Wrap" Margin="0,4,0,0"
+                       AutomationProperties.AutomationId="RateHint" />
+            <Label Content="Görüntü profili" Target="{Binding ElementName=QualityChoice}" Padding="0"
+                   Margin="0,12,0,4" FontSize="14" />
+            <ComboBox x:Name="QualityChoice" SelectedIndex="0" MinHeight="36"
+                      AutomationProperties.AutomationId="QualityChoice">
+                <ComboBoxItem Content="Dengeli · 12 / 24 Mbps" />
+                <ComboBoxItem Content="Düşük veri · 8 / 16 Mbps" AutomationProperties.AutomationId="QualityCompact" />
+                <ComboBoxItem Content="Net yazı · 20 / 40 Mbps" AutomationProperties.AutomationId="QualityDetail" />
+            </ComboBox>
+            <TextBlock Text="Bu bağlantıda izin ver" FontSize="15" FontWeight="SemiBold" Margin="0,16,0,4" />
+            <CheckBox x:Name="AllowPen" MinHeight="32"
+                      Content="Bu tablette S Pen’i otomatik kullan" />
+            <CheckBox x:Name="AllowTouch" Margin="0,4,0,0" MinHeight="32"
+                      Content="Tablette parmakla dokunarak PC’yi kontrol et" />
+            <CheckBox x:Name="AllowAudio" Margin="0,4,0,0" MinHeight="32"
+                      Content="PC sesini tablete göndermeye izin ver" />
+            <CheckBox x:Name="AllowUsb" Margin="0,4,0,0" MinHeight="32"
+                      AutomationProperties.AutomationId="AllowUsb"
+                      Content="USB kablosuyla da bağlan (ADB)" />
+            <WrapPanel Margin="0,12,0,0">
+                <Button x:Name="StartStream" AutomationProperties.AutomationId="StartStream" Content="Yayını aç"
+                        Click="StartStreamClick" MinHeight="36" Margin="0,0,8,4" IsDefault="True" />
+                <Button x:Name="StopStream" AutomationProperties.AutomationId="StopStream" Content="Yayını kapat"
+                        Click="StopStreamClick" MinHeight="36" Margin="0,0,0,4" IsEnabled="False" />
+            </WrapPanel>
+            <Border Background="#202B3A" CornerRadius="8" Margin="0,8,0,0" Padding="12,9">
+                <TextBlock x:Name="StatusLine" Foreground="#B3C2D6" TextWrapping="Wrap"
+                           AutomationProperties.AutomationId="StatusLine" AutomationProperties.LiveSetting="Polite" />
+            </Border>
+            <StackPanel x:Name="PairingPanel" Margin="0,12,0,0" Visibility="Collapsed">
+                <StackPanel.RenderTransform><TranslateTransform /></StackPanel.RenderTransform>
+                <Expander x:Name="PairingDetails" AutomationProperties.AutomationId="PairingDetails"
+                          Header="İlk eşleştirme kodu">
+                    <StackPanel Margin="0,4,0,0">
+                        <TextBox x:Name="PairingCode" AutomationProperties.AutomationId="PairingCode" IsReadOnly="True"
+                                 AutomationProperties.Name="İlk eşleştirme kodu"
+                                 FontFamily="Consolas" TextWrapping="Wrap" Margin="0,4,0,8" />
+                        <Button Content="Kodu kopyala" HorizontalAlignment="Left" MinHeight="36" Click="CopyCode" />
+                    </StackPanel>
+                </Expander>
+            </StackPanel>
+            <Button x:Name="ResetPairing" Content="Tablet eşleşmesini kaldır" IsEnabled="False"
+                    HorizontalAlignment="Left" MinHeight="32" Margin="0,8,0,0" Click="ResetPairingClick" />
+
+            <Separator Margin="0,20,0,16" />
+            <Button x:Name="OpenInk" AutomationProperties.AutomationId="OpenInk" Content="Ekrana yaz"
+                    HorizontalAlignment="Left" MinHeight="36" Click="OpenInkClick" />
+            <TextBlock Text="Seçili ekrandaki videoyu durdur, üzerine yaz. Gez ile oynatıcıya yeniden tıkla."
+                       Foreground="#B3BDCE" TextWrapping="Wrap" Margin="0,8,0,0" />
+        </StackPanel>
+    </ScrollViewer>
+</Window>

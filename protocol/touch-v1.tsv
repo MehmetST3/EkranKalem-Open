@@ -1,0 +1,16 @@
+kind	name	hex	count	canceled	contacts
+valid	empty	0100	0	false	-
+valid	one-extremes	0101010000ffff	1	false	1:0000:ffff
+valid	two-ids-and-endpoints	0102011234abcd20ffff0000	2	false	1:1234:abcd;32:ffff:0000
+valid	cancel	01ff	0	true	-
+invalid	empty-frame		0	false	-
+invalid	short-header	01	0	false	-
+invalid	wrong-version	0200	0	false	-
+invalid	third-contact	0103	0	false	-
+invalid	cancel-extra-byte	01ff00	0	false	-
+invalid	empty-extra-byte	010000	0	false	-
+invalid	one-truncated	0101010000ff	0	false	-
+invalid	one-extra-byte	0101010000ffff00	0	false	-
+invalid	zero-id	01010000000000	0	false	-
+invalid	id-above-32	01012100000000	0	false	-
+invalid	duplicate-id	010201000000000100000000	0	false	-
